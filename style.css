@@ -90,8 +90,8 @@ html {
 }
 
 .links {
-  display: flex;
-  gap: 10px;
+  min-height: auto;
+  align-items: flex-start;
 }
 .tabs {
   display: flex;
