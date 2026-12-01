@@ -8,6 +8,11 @@ body {
   min-height: 100vh;
   margin: 0;
 }
+
+html {
+  scroll-behavior: smooth; /* نزول ناعم */
+}
+
 /*DIV*/
 .page {
   width: 900px; margin: 0 auto;
@@ -88,6 +93,10 @@ body {
   display: flex;
   gap: 10px;
 }
+.tabs {
+  display: flex;
+  gap: 4px;
+}
 
 /*DIV*/
 
@@ -109,14 +118,21 @@ body {
   font: 14px 'Silkscreen', Tahoma;
   color: #7d878b;
 }
+.logo {
+  font: 16px 'Silkscreen', Tahoma;
+  color: #7d878b;
+}
 
 /*SPAN*/
 
 /*NAVBAR*/
 nav {
   display: flex;
-  gap: 4px;
-  margin: 30px 0 10px;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #c5c7c0;
+  padding-bottom: 6px;
+  margin: 30px 0 16px;
 }
 
 nav a { text-decoration: none; } /* يشيل الخط تحت الروابط */
